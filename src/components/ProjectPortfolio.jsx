@@ -3,12 +3,12 @@ import { motion } from "framer-motion";
 
 const ProjectPortfolio = () => {
   const colors = {
-    primary: "#1A194D",
-    accent: "#E6A317",
-    white: "#FFFFFF",
-    bgLight: "#F8F9FA",
+    primary: "#5b4308",
+    accent: "#a3790e",
+    white: "#f8f0da",
+    bgLight: "#fadc9b",
     line: "rgba(26, 25, 77, 0.1)",
-    text: "#353378",
+    text: "#000000",
   };
 
   const completed = [

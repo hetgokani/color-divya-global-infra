@@ -4,13 +4,13 @@ import { motion } from "framer-motion";
 const Timeline = () => {
   // 🎨 PURE PURPLE REFINED PALETTE
   const colors = {
-    primary: "#1A194D",
-    medium: "#353378",
-    light: "#62579C",
-    white: "#FFFFFF",
+    primary: "#5b4308",
+    medium: "#5b4308",
+    light: "#5b4308",
+    white: "#fadc9b",
     ghost: "rgba(53, 51, 120, 0.06)",
     line: "rgba(53, 51, 120, 0.15)",
-    accent: "#E6A317",
+    accent: "#a3790e",
   };
 
   const timelineData = [

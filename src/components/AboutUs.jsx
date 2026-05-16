@@ -4,10 +4,10 @@ import tank from "../assets/tank.png";
 
 const AboutUs = () => {
   const colors = {
-    primary: "#1A194D",
-    white: "#FFFFFF",
+    primary: "#5b4308",
+    white: "#fadc9b",
     line: "rgba(26, 25, 77, 0.08)",
-    accent: "#E6A317",
+    accent: "#a3790e",
   };
 
   const stats = [
@@ -271,7 +271,7 @@ const AboutUs = () => {
                     fontSize: "8px",
                     fontWeight: "900",
                     fill: colors.primary,
-                    opacity: 0.2,
+                    opacity: 1,
                     textTransform: "uppercase",
                     letterSpacing: "4px",
                   }}

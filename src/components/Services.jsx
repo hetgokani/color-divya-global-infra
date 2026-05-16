@@ -20,10 +20,11 @@ const Services = () => {
   }, []);
 
   const colors = {
-    primary: "#1A194D",
-    medium: "#353378",
-    accent: "#E6A317",
-    white: "#FFFFFF",
+    primary: "#5b4308",
+    medium: "#5b4308",
+    accent: "#a3790e",
+    white: "#fadc9b",
+    white2: "#f8f0da",
     line: "rgba(53, 51, 120, 0.08)",
     waterBright: "#00E5FF",
     waterMid: "#0077BE",
@@ -236,7 +237,7 @@ const Services = () => {
             transition={{ type: "spring", bounce: 0.4, duration: 0.8 }}
             whileHover={isMobile ? {} : { y: -15 }}
             style={{
-              backgroundColor: colors.white,
+              backgroundColor: colors.white2,
               border: `1px solid ${colors.line}`,
               // FIXED: Optimized padding for mobile
               padding: isMobile ? "40px 25px" : "50px 40px",

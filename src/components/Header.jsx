@@ -34,7 +34,7 @@ const Header = () => {
   const colors = {
     primary: "#1A194D",
     white: "#FFFFFF",
-    accent: "#E6A317",
+    accent: "#ffbf34",
     line: "rgba(26, 25, 77, 0.08)",
     borderLine: "rgba(26, 25, 77, 0.15)",
     textDark: "#333333",
@@ -70,6 +70,7 @@ const Header = () => {
     },
     {
       name: "SERVICES",
+      path: "/services/water-supply",
 
       dropdown: [
         {

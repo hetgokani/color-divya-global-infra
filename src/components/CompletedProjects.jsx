@@ -7,11 +7,12 @@ const CompletedProjects = () => {
   const navigate = useNavigate();
 
   const theme = {
-    primary: "#1A194D", // Heavy Navy Blue
-    accent: "#E6A317", // Construction Gold/Orange
-    white: "#FFFFFF",
+    primary: "#5b4308", // Heavy Navy Blue
+    accent: "#a3790e", // Construction Gold/Orange
+    white: "#fadc9b",
+    white2: "#f8f0da",
     gridGrey: "rgba(26, 25, 77, 0.08)", // Blueprint line color
-    textGrey: "#4b5563",
+    textGrey: "#000000",
   };
 
   return (
@@ -125,7 +126,7 @@ const CompletedProjects = () => {
               // --- NAVIGATION ON CLICK ---
               onClick={() => navigate(`/project/${project.id}`)}
               style={{
-                backgroundColor: theme.white,
+                backgroundColor: theme.white2,
                 border: `1px solid ${theme.gridGrey}`,
                 display: "flex",
                 flexDirection: "column",

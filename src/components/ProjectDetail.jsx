@@ -23,12 +23,12 @@ const ProjectDetail = () => {
   if (!project) return null;
 
   const theme = {
-    primary: "#1A194D",
-    accent: "#E6A317",
-    white: "#FFFFFF",
-    concrete: "#F3F4F6",
-    gridGrey: "rgba(26, 25, 77, 0.08)",
-    textDark: "#1F2937",
+    primary: "#5b4308", // Heavy Navy Blue
+    accent: "#a3790e", // Construction Gold/Orange
+    white: "#fadc9b",
+    white2: "#f8f0da",
+    gridGrey: "rgba(26, 25, 77, 0.08)", // Blueprint line color
+    textGrey: "#000000",
   };
 
   return (
@@ -185,7 +185,7 @@ const ProjectDetail = () => {
                   letterSpacing: "3px",
                 }}
               >
-                TECHNICAL SPECS OVERVIEW
+                PROJECT OVERVIEW
               </span>
             </div>
 

@@ -14,11 +14,11 @@ const DirectorBoard = () => {
   }, []);
 
   const colors = {
-    primary: "#1A194D", // Heavy Navy
-    accent: "#F2994A", // Hi-Vis Construction Orange
+    primary: "#5b4308", // Heavy Navy
+    accent: "#a3790e", // Hi-Vis Construction Orange
     slate: "#0F172A", // Site Ground
-    white: "#FFFFFF",
-    concrete: "#E2E8F0",
+    white: "#fadc9b",
+    concrete: "#38393a37",
     steel: "rgba(242, 153, 74, 0.1)",
   };
 

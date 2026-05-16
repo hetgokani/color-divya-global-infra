@@ -11,14 +11,15 @@ const ContactForm = () => {
   });
 
   const colors = {
-    primary: "#1A194D",
-    medium: "#353378",
-    light: "#62579C",
-    accent: "#E6A317",
-    white: "#FFFFFF",
+    primary: "#5b4308 ",
+    medium: "#5b4308 ",
+    light: "#5b4308 ",
+    accent: "#a3790e ",
+    white: "#fadc9b",
+    white2: "#f8f0da",
     line: "rgba(53, 51, 120, 0.08)",
     inputBorder: "rgba(26, 25, 77, 0.15)",
-    inputBg: "#f8f9fa",
+    inputBg: "#baa266 ",
   };
 
   const handleChange = (e) => {
@@ -124,8 +125,8 @@ const ContactForm = () => {
 
         /* Premium Focus & Interaction States */
         input:focus, textarea:focus {
-          border-color: ${colors.primary} !important;
-          background-color: ${colors.white} !important;
+          border-color: ${colors.primary2} !important;
+          background-color: ${colors.white2} !important;
           box-shadow: 0 15px 35px rgba(26, 25, 77, 0.06);
         }
         
@@ -161,14 +162,14 @@ const ContactForm = () => {
         
         .submit-btn:hover {
           background-color: ${colors.primary};
-          color: ${colors.white};
+          color: ${colors.white2};
           border-color: ${colors.primary};
           transform: translateY(-3px);
           box-shadow: 0 15px 30px rgba(26, 25, 77, 0.15);
         }
 
         .submit-btn:hover .accent-bar {
-          background-color: ${colors.white} !important;
+          background-color: ${colors.white2} !important;
         }
 
         /* Contact Details Custom Styling */
@@ -286,7 +287,7 @@ const ContactForm = () => {
             viewport={{ once: true }}
             style={{
               padding: "50px 40px",
-              backgroundColor: colors.white,
+              backgroundColor: colors.white2,
               border: `1px solid ${colors.line}`,
               boxShadow: "0 20px 40px rgba(0,0,0,0.04)",
               display: "flex",
@@ -342,10 +343,8 @@ const ContactForm = () => {
               <div>
                 <h5>Corporate Office</h5>
                 <p>
-                  The Millennium, Office No. 808, 8th Floor,
-                  <br />
-                  Near Nana Mova Circle, 150- Feet Ring Road, Rajkot-360004
-                  Gujarat.
+                  The Millennium, Office No. 808, 8th Floor, Near Nana Mova
+                  Circle, 150- Feet Ring Road, Rajkot-360004 Gujarat.
                 </p>
               </div>
             </div>

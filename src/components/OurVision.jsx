@@ -11,11 +11,13 @@ import {
 
 const OurVision = () => {
   const colors = {
-    primary: "#1A194D",
-    medium: "#353378",
-    light: "#62579C",
-    accent: "#E6A317",
-    white: "#FFFFFF",
+    primary: "#5b4308",
+    medium: "#5b4308",
+    light: "#5b4308",
+    accent: "#a3790e",
+    white: "#fadc9b",
+    white2: "#f8f0da",
+
     line: "rgba(53, 51, 120, 0.08)",
   };
 
@@ -191,7 +193,7 @@ const OurVision = () => {
               }}
               style={{
                 padding: "45px 35px",
-                backgroundColor: colors.white,
+                backgroundColor: colors.white2,
                 border: `1px solid ${colors.line}`,
                 boxShadow: "0 15px 35px rgba(0,0,0,0.03)",
                 display: "flex",

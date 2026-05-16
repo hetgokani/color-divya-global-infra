@@ -3,12 +3,12 @@ import { motion } from "framer-motion";
 
 const OngoingProjects = () => {
   const theme = {
-    primary: "#1A194D", // Heavy Navy Blue
-    accent: "#E6A317", // Construction Gold
-    white: "#FFFFFF",
+    primary: "#5b4308", // Heavy Navy Blue
+    accent: "#a3790e", // Construction Gold/Orange
+    white: "#fadc9b",
+    white2: "#f8f0da",
     gridGrey: "rgba(26, 25, 77, 0.08)", // Blueprint line color
-    textGrey: "#4b5563",
-    lightGrey: "#f8f9fa",
+    textGrey: "#000000",
   };
 
   const ongoingProjectsData = [
@@ -188,7 +188,7 @@ const OngoingProjects = () => {
               viewport={{ once: true, margin: "-20px" }}
               transition={{ duration: 0.6, delay: index * 0.05 }}
               style={{
-                backgroundColor: theme.white,
+                backgroundColor: theme.white2,
                 border: `1px solid ${theme.gridGrey}`,
                 display: "flex",
                 flexDirection: "column",

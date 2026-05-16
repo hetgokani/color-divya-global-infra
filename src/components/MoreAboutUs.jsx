@@ -5,11 +5,11 @@ import constructionImg from "../assets/construction2.png"; // Ensure this path i
 const MoreAboutUs = () => {
   // Updated theme matching the screenshots
   const theme = {
-    navyBlue: "#111439", // Deep blue from headings
-    gold: "#eeb422", // Yellow/Gold from lines and accents
-    gridGrey: "#f3f3f3", // Very light grey for background grid
-    textGrey: "#4b5563", // Subtle grey for paragraph text
-    white: "#FFFFFF",
+    navyBlue: "#5b4308", // Deep blue from headings
+    gold: "#a3790e", // Yellow/Gold from lines and accents
+    gridGrey: "#4643433a", // Very light grey for background grid
+    textGrey: "#000000", // Subtle grey for paragraph text
+    white: "#fadc9b",
   };
 
   const structuralReveal = {

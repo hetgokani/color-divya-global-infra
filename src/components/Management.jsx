@@ -5,11 +5,11 @@ import ceo2 from "../assets/ceo2.PNG";
 
 const Management = () => {
   const colors = {
-    primary: "#1A194D",
-    medium: "#353378",
-    light: "#62579C",
-    accent: "#E6A317",
-    white: "#FFFFFF",
+    primary: "#5b4308",
+    medium: "#5b4308",
+    light: "#5b4308",
+    accent: "#a3790e",
+    white: "#fadc9b",
     line: "rgba(53, 51, 120, 0.08)",
   };
 

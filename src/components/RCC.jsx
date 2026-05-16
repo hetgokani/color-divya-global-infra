@@ -6,12 +6,12 @@ import rccImg from "../assets/s3.webp";
 
 const RCC = () => {
   const theme = {
-    navyBlue: "#111439",
-    gold: "#eeb422",
-    gridGrey: "#f3f3f3",
-    textGrey: "#4b5563",
-    white: "#FFFFFF",
-    lightGrey: "#f9fafb",
+    navyBlue: "#5b4308",
+    gold: "#a3790e",
+    gridGrey: "#3534342f",
+    textGrey: "#000000",
+    white: "#fadc9b",
+    lightGrey: "#f8f0da",
   };
 
   const structuralReveal = {
